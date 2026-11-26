@@ -1,6 +1,6 @@
 # Low Salience — website
 
-Homepage, help and privacy policy for
+Homepage, help, pricing, terms, refund and privacy policies for
 Low Salience, a browser extension that turns
 down distractions in WhatsApp Web.
 
