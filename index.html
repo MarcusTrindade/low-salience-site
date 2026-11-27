@@ -6,152 +6,279 @@
     <title>Low Salience — Focus for WhatsApp Web</title>
     <meta
       name="description"
-      content="Browser extension that hides Status, Channels, Communities, Archived chats and unread badges in WhatsApp Web. No data collected."
+      content="Browser extension that takes the distractions out of WhatsApp Web: hide Status, Channels and unread badges for free; with Pro, set focus hours and choose which chats can ring."
     />
     <link rel="icon" href="icon-128.png" />
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
-    <main>
-      <header class="brand">
-        <img src="icon-128.png" alt="" />
-        <a href="./">Low Salience</a>
-      </header>
-
-      <h1>Keep WhatsApp Web open. Leave the distractions out.</h1>
-      <p class="lead">
-        A browser extension for people who work in WhatsApp Web all day. It hides the parts built to
-        grab your attention, so you deal with the conversations you choose, when you choose.
-      </p>
-
-      <p>
-        <strong>Install:</strong>
-        <a
-          href="https://chromewebstore.google.com/detail/klekibpcikdagcdefedonbakagpkgiek?utm_source=site&amp;utm_medium=install_link"
-          >Chrome Web Store</a
-        >
-        (also Brave and other Chromium browsers). Firefox and Edge: coming soon.
-      </p>
-      <p>Available in English, Portuguese (Brazil) and Spanish.</p>
-
-      <h2>What it hides</h2>
-      <ul class="features">
-        <li><strong>Status</strong>: the Status button and its update dot</li>
-        <li><strong>Channels</strong>: the Channels button</li>
-        <li><strong>Communities</strong>: the Communities button</li>
-        <li><strong>Archived</strong>: the Archived row and its counter</li>
-        <li>
-          <strong>Unread badges</strong>: the green counters on chats, on the side bar and on label
-          filters, and the @ of mentions; the green time of new messages turns grey
-        </li>
-        <li><strong>Chat times</strong> (optional, off by default): the time next to every chat</li>
-        <li>
-          <strong>Tab counter</strong>: the “(3)” in the browser tab title and the number on the tab
-          icon
-        </li>
-      </ul>
-
-      <h2>Private and fast by design</h2>
-      <p>
-        Low Salience collects no data, makes no network requests and never reads your messages,
-        contacts or media. It hides elements with a stylesheet the browser applies before WhatsApp
-        draws the page, and its small script only looks at the side bar and the tab's title and
-        icon, never at your chat list. Read the <a href="privacy.html">privacy policy</a>.
-      </p>
-
-      <h2 id="pricing">Pricing</h2>
-      <div class="plans">
-        <section class="plan">
-          <h3>Free</h3>
-          <p class="price">US$ 0</p>
-          <p>
-            Everything above: hide Status, Channels, Communities, Archived, unread badges, chat
-            times and the tab counter. Free forever.
-          </p>
-        </section>
-        <section class="plan">
-          <h3>Pro <span class="soon">launching soon</span></h3>
-          <p class="price">
-            US$ 4.99<small>/month</small> · US$ 35.88<small>/year</small> · US$ 59<small>
-              lifetime</small
-            >
-          </p>
-          <ul>
-            <li>
-              <strong>Focus schedule:</strong> focus turns on and off by itself on the days and
-              hours you set, with breaks such as lunch
-            </li>
-            <li>
-              <strong>Focus chats:</strong> only the chats you choose ring and stand out, the rest
-              are dimmed and silent; or silence just a few noisy ones
-            </li>
-            <li>
-              <strong>Keep dimmed chats in place</strong> (optional): they stop jumping to the top
-              of the list
-            </li>
-          </ul>
-          <p>
-            Try every Pro feature free for 7 days, no card needed. One license works on up to 3
-            computers. Payments are handled by Dodo Payments, our merchant of record.
-          </p>
-        </section>
+  <body class="home">
+    <nav class="topbar">
+      <div class="wrap">
+        <a class="logo" href="./"><img src="icon-128.png" alt="" /> Low Salience</a>
+        <span class="links">
+          <a href="#features">Features</a>
+          <a href="#pro">Pro</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#help">Help</a>
+        </span>
       </div>
+    </nav>
 
-      <h2 id="help">Help</h2>
+    <main class="wrap">
+      <section class="hero">
+        <div>
+          <h1>Keep WhatsApp Web open. Leave the distractions out.</h1>
+          <p class="lead">
+            Low Salience is a browser extension for people who work in WhatsApp Web all day. It
+            hides the parts built to grab your attention, and with Pro it decides when you are in
+            focus and which chats can reach you.
+          </p>
+          <p class="cta">
+            <a
+              class="button"
+              href="https://chromewebstore.google.com/detail/klekibpcikdagcdefedonbakagpkgiek?utm_source=site&amp;utm_medium=hero"
+              >Add to Chrome — it's free</a
+            >
+            <a class="button secondary" href="#pricing">See Pro pricing</a>
+          </p>
+          <p class="small">
+            Works in Chrome, Brave and other Chromium browsers; Edge and Firefox coming soon. In
+            English, Portuguese and Spanish. No account needed, no data collected.
+          </p>
+        </div>
+        <figure class="shot hero-shot">
+          <img
+            src="img/popup-pro.png"
+            width="340"
+            alt="The Low Salience popup: focus is on, a schedule from 9:00 to 18:00 with a lunch break, only 3 chats can ring, and switches to hide Status, Channels, Communities, Archived, unread badges and the tab counter."
+          />
+        </figure>
+      </section>
 
-      <h3>How do I pause it?</h3>
-      <p>
-        Click the Low Salience icon in the toolbar and turn off the switch at the top, or press
-        <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd>. Everything comes back instantly; press again
-        to hide it all.
-      </p>
+      <section id="features">
+        <h2>Free: hide what pulls you away</h2>
+        <p>
+          Each item has its own switch in the toolbar popup. Changes apply instantly, and
+          <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd> turns everything off and on again.
+        </p>
+        <ul class="grid">
+          <li><strong>Status</strong>The Status button and its update dot.</li>
+          <li><strong>Channels and Communities</strong>Their buttons in the side bar.</li>
+          <li><strong>Archived</strong>The Archived row and its counter.</li>
+          <li>
+            <strong>Unread badges</strong>The green counters, the @ of mentions and the green time
+            of new messages.
+          </li>
+          <li><strong>Chat times</strong>Optional: the time next to every chat.</li>
+          <li><strong>Tab counter</strong>The “(3)” in the tab title and on the tab icon.</li>
+        </ul>
+      </section>
 
-      <h3>How do I know it is on?</h3>
-      <p>
-        The Low Salience icon in the toolbar is in colour on WhatsApp Web tabs and grey everywhere
-        else, where it has nothing to do.
-      </p>
+      <section id="pro">
+        <h2>Pro: focus on your terms</h2>
+        <div class="feature">
+          <div>
+            <h3>Focus schedule</h3>
+            <p>
+              Focus turns on and off by itself on the days and hours you set, overnight included,
+              with named breaks such as lunch. Outside the schedule WhatsApp Web looks as usual. The
+              popup switch and the shortcut still pause or resume until the next change.
+            </p>
+          </div>
+          <figure class="shot">
+            <img
+              src="img/schedule.png"
+              alt="Settings: a focus schedule from Monday to Friday, 9:00 AM to 6:00 PM, with a lunch break from 12:00 to 1:00 PM."
+            />
+          </figure>
+        </div>
+        <div class="feature">
+          <div>
+            <h3>Focus chats</h3>
+            <p>
+              <strong>Only these ring:</strong> the chats you choose keep their sound, counter and
+              colour; every other chat is dimmed and silent. Or the opposite,
+              <strong>these stay quiet:</strong> silence just a few noisy groups. Dimmed chats stay
+              in the list and come back on hover, and you can keep them from jumping to the top.
+            </p>
+            <p class="small">
+              Sound is filtered in this browser only; your phone is not affected. If the extension
+              cannot tell which chat a sound comes from, the sound plays, so you never miss a
+              message.
+            </p>
+          </div>
+          <figure class="shot">
+            <img
+              src="img/focus-chats.png"
+              alt="Settings: Focus chats on, in the mode Only these ring, with three chats listed: Team — Product, Ana (manager) and Client: Acme Co."
+            />
+          </figure>
+        </div>
+      </section>
 
-      <h3>Can I hide only some things?</h3>
-      <p>Yes. Each item in the popup has its own switch. Changes apply immediately.</p>
+      <section id="pricing">
+        <h2>Pricing</h2>
+        <p>
+          Start free. Try every Pro feature for 7 days, with no card and no account, then pick a
+          plan. Prices in US dollars; taxes, if any, are added at checkout.
+        </p>
+        <div class="plans">
+          <section class="plan">
+            <h3>Free</h3>
+            <p class="price">US$ 0</p>
+            <p>
+              Hide Status, Channels, Communities, Archived, unread badges, chat times and the tab
+              counter. Free forever.
+            </p>
+            <a
+              class="button secondary"
+              href="https://chromewebstore.google.com/detail/klekibpcikdagcdefedonbakagpkgiek?utm_source=site&amp;utm_medium=pricing"
+              >Add to Chrome</a
+            >
+          </section>
+          <section class="plan">
+            <h3>Pro Monthly</h3>
+            <p class="price">US$ 4.99<small> / month</small></p>
+            <p>Everything in Free, plus the focus schedule and focus chats. Cancel anytime.</p>
+            <a
+              class="button secondary"
+              href="https://chromewebstore.google.com/detail/klekibpcikdagcdefedonbakagpkgiek?utm_source=site&amp;utm_medium=pricing_pro"
+              >Try free for 7 days</a
+            >
+          </section>
+          <section class="plan featured">
+            <h3>Pro Annual <span class="tag">save 40%</span></h3>
+            <p class="price">US$ 35.88<small> / year</small></p>
+            <p>Same as Monthly, billed once a year: US$ 2.99 a month.</p>
+            <a
+              class="button"
+              href="https://chromewebstore.google.com/detail/klekibpcikdagcdefedonbakagpkgiek?utm_source=site&amp;utm_medium=pricing_pro"
+              >Try free for 7 days</a
+            >
+          </section>
+          <section class="plan">
+            <h3>Pro Lifetime</h3>
+            <p class="price">US$ 59<small> once</small></p>
+            <p>One payment, Pro for as long as it is offered, with its updates.</p>
+            <a
+              class="button secondary"
+              href="https://chromewebstore.google.com/detail/klekibpcikdagcdefedonbakagpkgiek?utm_source=site&amp;utm_medium=pricing_pro"
+              >Try free for 7 days</a
+            >
+          </section>
+        </div>
+        <p class="small">
+          Every Pro license works on up to 3 computers. Monthly and annual plans renew automatically
+          until cancelled; Pro stays active until the end of the period you paid for. See the
+          <a href="terms.html">terms</a> and the <a href="refund.html">refund policy</a>.
+        </p>
 
-      <h3>Something is showing again</h3>
-      <p>
-        WhatsApp changes its interface from time to time, which can stop an item from being hidden
-        until we ship an update. Reload WhatsApp Web first; if it is still visible, tell us which
-        item and your browser (contact below) and we will fix it.
-      </p>
+        <h3 id="buy">How buying works</h3>
+        <ol class="steps">
+          <li>
+            Install Low Salience and open its settings (right-click the toolbar icon → Options).
+          </li>
+          <li>
+            Under <strong>Low Salience Pro</strong>, start the 7-day free trial, or choose a plan.
+          </li>
+          <li>
+            Pay on the secure checkout of <strong>Dodo Payments</strong>, our merchant of record.
+            Dodo handles the payment, taxes and invoice.
+          </li>
+          <li>Your license key appears after payment and arrives by email.</li>
+          <li>Paste it in the settings and click Activate. Pro turns on right away.</li>
+        </ol>
+        <figure class="shot narrow">
+          <img
+            src="img/pro-panel.png"
+            alt="The Low Salience Pro section of the settings: a button to start the 7-day free trial, buttons for the monthly, annual and lifetime plans, and a field to paste the license key."
+          />
+        </figure>
+      </section>
 
-      <h3>The keyboard shortcut does not work</h3>
-      <p>
-        Another extension may use the same keys. Change it at
-        <code>chrome://extensions/shortcuts</code> (Chrome, Edge, Brave) or in Firefox under Add-ons
-        → ⚙ → Manage Extension Shortcuts.
-      </p>
+      <section id="privacy">
+        <h2>Private by design</h2>
+        <p>
+          Low Salience never reads your messages, contacts or media, and sends nothing about your
+          chats anywhere. The free features make no network requests at all. Pro checks your license
+          key with Dodo Payments when you activate it and about once a day after that; that is the
+          only connection the extension makes. Read the
+          <a href="privacy.html">privacy policy</a>.
+        </p>
+      </section>
 
-      <h3>Does it work with WhatsApp Business?</h3>
-      <p>Yes, on WhatsApp Web (web.whatsapp.com) for both regular and Business accounts.</p>
+      <section id="help">
+        <h2>Help</h2>
 
-      <h3>Does it change my account or my phone?</h3>
-      <p>
-        No. It only hides parts of the screen in your browser. Your chats, archive, status and
-        notifications on your phone are untouched. Uninstall it and WhatsApp Web looks exactly as
-        before.
-      </p>
+        <h3>How do I pause it?</h3>
+        <p>
+          Click the Low Salience icon in the toolbar and turn off the switch at the top, or press
+          <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd>. Everything comes back instantly.
+        </p>
 
-      <h2 id="contact">Contact</h2>
-      <p>
-        Questions, bugs or ideas: <a href="mailto:marcao9a22@gmail.com">marcao9a22@gmail.com</a>
-      </p>
+        <h3>How do I know it is on?</h3>
+        <p>
+          The Low Salience icon is in colour on WhatsApp Web tabs and grey everywhere else, where it
+          has nothing to do.
+        </p>
+
+        <h3>Something is showing again</h3>
+        <p>
+          WhatsApp changes its interface from time to time, which can stop an item from being hidden
+          until we ship an update. Reload WhatsApp Web first; if it is still visible, tell us which
+          item and your browser and we will fix it.
+        </p>
+
+        <h3>How do I move Pro to another computer?</h3>
+        <p>
+          In the settings, click <strong>Deactivate on this computer</strong>, then paste the same
+          key on the other one. A key can be active on up to 3 computers at a time.
+        </p>
+
+        <h3>How do I cancel my subscription?</h3>
+        <p>
+          Use the link in your receipt email, or write to us. You will not be charged again, and Pro
+          stays active until the end of the period you paid for.
+        </p>
+
+        <h3>Does it work with WhatsApp Business?</h3>
+        <p>Yes, on WhatsApp Web (web.whatsapp.com) for both regular and Business accounts.</p>
+
+        <h3>Does it change my account or my phone?</h3>
+        <p>
+          No. It only changes what you see and hear in your browser. Uninstall it and WhatsApp Web
+          looks exactly as before.
+        </p>
+
+        <h3>The keyboard shortcut does not work</h3>
+        <p>
+          Another extension may use the same keys. Change it at
+          <code>chrome://extensions/shortcuts</code> (Chrome, Edge, Brave) or in Firefox under
+          Add-ons → ⚙ → Manage Extension Shortcuts.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>
+          Questions, billing, bugs or ideas:
+          <a href="mailto:marcao9a22@gmail.com">marcao9a22@gmail.com</a>. We usually answer within
+          two business days.
+        </p>
+      </section>
 
       <footer>
         <p>
-          Low Salience is an independent project. It is not affiliated with, endorsed by or
-          sponsored by WhatsApp or Meta Platforms, Inc. WhatsApp is a trademark of WhatsApp LLC.
+          Low Salience is made and sold by Marcus Trindade, an independent developer based in
+          Brazil. Payments are processed by Dodo Payments, the merchant of record.
+        </p>
+        <p>
+          Low Salience is not affiliated with, endorsed by or sponsored by WhatsApp or Meta
+          Platforms, Inc. WhatsApp is a trademark of WhatsApp LLC.
         </p>
         <p>
           <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a> ·
-          <a href="refund.html">Refund policy</a>
+          <a href="refund.html">Refund policy</a> · <a href="#contact">Contact</a>
         </p>
       </footer>
     </main>
